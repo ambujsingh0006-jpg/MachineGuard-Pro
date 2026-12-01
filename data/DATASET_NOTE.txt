@@ -1,0 +1,1 @@
+Bundled fallback dataset: synthetic demonstration data generated for this project. It is NOT the official UCI AI4I dataset and must not be described as real factory data. On startup the app attempts to download the official UCI AI4I 2020 CSV; if successful, it uses that dataset instead.
